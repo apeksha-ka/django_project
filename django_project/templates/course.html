@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>course</h1>
+  
+<ul>
+  {% for x in mycourse %}
+    <li>{{ x.title }} {{ x.duration }} {{x.fee}}</li>
+  {% endfor %}
+</ul>
+
+</body>
+</html>                  
